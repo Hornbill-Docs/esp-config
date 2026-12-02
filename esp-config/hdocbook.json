@@ -3,7 +3,7 @@
   "title": "Platform Configuration Guide",
   "description": "Configuration and Administration Guide for the Hornbill ESP Platform",
   "publicSource": "https://github.com/Hornbill-Docs/esp-config",
-  "version": "1.16.1",
+  "version": "1.17.0",
   "productFamily": "esp",
   "tags": [
     "esp",
@@ -481,6 +481,10 @@
           {
             "text": "Workflow",
             "items": [
+              {
+                "text": "Workflow List",
+                "link": "/esp-config/automation/workflow-list"
+              },
               {
                 "text": "Workflow Designer",
                 "link": "esp-config/automation/workflow-designer"

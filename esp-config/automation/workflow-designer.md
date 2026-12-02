@@ -5,41 +5,6 @@ layout: article-toc
 
 The Workflow Designer lets you define and build workflows that can then be used to standardize and automate your processes. You can define a logical sequence of activities and automated tasks in a workflow that can then be repeated reliably.
 
-## Tool Bar
-
-* **Filter**: Filter the list of workflows by typing text that will match against the following fields: Workflow name, Category, Created By, and Updated By.
-* **Status Filter**: Filter the list of workflows by status using the options `Show All Workflows`, `Show Active Workflows`, and `Show De-Activated Workflows`.
-* **Search workflows for a set value**: This option will search all of your existing workflows for a string of text. For example, you can search on a User ID to locate all the workflows where that User ID has been set within the workflow options.
-* **Create New**: Select this option to create a new workflow.
-* **Delete**: Delete one or more workflows that have been selected in the list of workflows. This option will only be available once a workflow has been selected.
-
-### Search workflows
-
-Use Search Workflow to find where a value is used in workflow configuration. For example, before changing an approval process, search for the current approver’s user ID to find workflows that may need updating. The **Filter** field on the workflow list searches the workflow name, category, and the users who created or updated the workflow.
-
-#### Search workflow properties by value
-
-1. On the **Workflows** list, select the magnifying glass icon in the toolbar. Its tooltip is **Search workflows for a set value**.
-2. In the **Search Workflow Properties By Value** dialog, enter the value in the **Search for text…** field. Use a specific value, such as a user ID, team ID, or full email address.
-3. Use the status list in the dialog to choose **Show All Processes**, **Show Active Processes**, or **Show De-Activated Processes**.
-4. Select **Search**.
-
-#### Review workflow search results
-
-The results show each matching workflow, its **Active State**, and the number of **Matches**. Select a workflow name to open it in the Workflow Designer and review the relevant properties.
-
-The same text can appear in several kinds of properties. For example, `firstlinesupport` could match a team ID, a group ID, an email address, or text in an email template. Confirm each reference in the workflow before making changes.
-
-## List
-
-* **Column Headings**: Each heading can be clicked on to change the order in which the workflows are displayed.
-* **Workflow**: Column that displays the name of each individual workflow. This can be clicked on to view and edit the selected workflow within the Workflow Designer.
-* **Actions**: Some quick access options are available in the last column for each workflow.
-* **Process Publishing & Activation**: Clicking this option will allow you to publish the workflow, using the latest draft version. You are also able to activate one of the previous 10 versions of the workflow or copy them back to the draft version.
-* **Copy process**: Create an identical copy of this workflow.
-* **Rename process**: Rename this workflow. This can only be done when the workflow has no executed processes with a status of active or suspended. Use the Manage Executed Processes option to identify and manage these executed processes.
-* **Delete process**: Delete this workflow. This can only be done when the workflow has no executed processes with a status of active or suspended. Use the Manage Executed Processes option to identify and manage these executed processes.
-
 ## Stages
 
 A stage is a container for a set of actions or tasks that fulfill a particular aspect of a workflow.  
