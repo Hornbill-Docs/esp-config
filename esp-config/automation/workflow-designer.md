@@ -13,6 +13,23 @@ The Workflow Designer lets you define and build workflows that can then be used 
 * **Create New**: Select this option to create a new workflow.
 * **Delete**: Delete one or more workflows that have been selected in the list of workflows. This option will only be available once a workflow has been selected.
 
+### Search workflows
+
+Use Search Workflow to find where a value is used in workflow configuration. For example, before changing an approval process, search for the current approver’s user ID to find workflows that may need updating. The **Filter** field on the workflow list searches the workflow name, category, and the users who created or updated the workflow.
+
+#### Search workflow properties by value
+
+1. On the **Workflows** list, select the magnifying glass icon in the toolbar. Its tooltip is **Search workflows for a set value**.
+2. In the **Search Workflow Properties By Value** dialog, enter the value in the **Search for text…** field. Use a specific value, such as a user ID, team ID, or full email address.
+3. Use the status list in the dialog to choose **Show All Processes**, **Show Active Processes**, or **Show De-Activated Processes**.
+4. Select **Search**.
+
+#### Review workflow search results
+
+The results show each matching workflow, its **Active State**, and the number of **Matches**. Select a workflow name to open it in the Workflow Designer and review the relevant properties.
+
+The same text can appear in several kinds of properties. For example, `firstlinesupport` could match a team ID, a group ID, an email address, or text in an email template. Confirm each reference in the workflow before making changes.
+
 ## List
 
 * **Column Headings**: Each heading can be clicked on to change the order in which the workflows are displayed.
