@@ -24,6 +24,26 @@ Use the toolbar at the top of the Reports list to manage your report collection:
 * **Create New Report**: Select **+ Create New Report** to build a new report.
 * **Delete Selected**: Remove the selected reports from the list.
 
+## Exporting report definitions
+
+Report exports contain only report definitions. To download the results of a report run, use [Report History](/esp-config/reporting/reports#report-history).
+
+* **Single report.** Open a saved report and choose **Download with sensitive information** or **Download without sensitive information** from the **Download** menu.
+* **Report package.** From the Reports list, open **Export Reports** using **Import/Export Reports**. Enter a package name. **Include Sensitive Information** is cleared by default. Select the checkbox if you want to keep the full report settings, then select **Export**.
+
+When you exclude sensitive information, Hornbill removes these settings from each exported definition:
+
+* Delivery settings, including email recipients and subject, the SFTP key and folder, and the target document.
+* The report schedule.
+* Output formats.
+* Internal metadata, such as report title translations.
+
+The export still includes the data source, columns, criteria, and layout.
+
+:::warning
+Values entered in criteria or filters, such as a specific user ID, stay in the export. Review those values before sharing the file.
+:::
+
 ## Report configuration
 
 To edit a report, select the report name from the list. To build a new one, select **+ Create New Report**.
@@ -45,12 +65,8 @@ The following actions are available in the toolbar when a report is open:
 * **Save**: Commit your changes. You must save a report before you can run it.
 * **Copy Report As**: Create a duplicate of the current report with a new name. This option appears after the initial save.
 * **Run**: Manually execute the report. Find the results in the **Report History** tab. The **Run** button is disabled if there are unsaved changes or if a report is currently generating.
-* **Download**: Export the report definition file to share with another Hornbill instance. Available after you save the report. A drop-down allows you to export with or without Schedule or Delivery options (see Warning).
+* **Download**: After you save the report, use this menu to [download its definition](/esp-config/reporting/reports#exporting-report-definitions) for sharing with another Hornbill instance.
 * **Upload**: Import a report definition file. This action overwrites all current settings for the report.
-
- :::warning
-  Report definitions include schedule and delivery information, such as email addresses and upload locations. Before downloading or uploading a report, review this data to ensure it's appropriate for sharing. If you do not wish to export the report with the Schedule information such as recipients email address or SFTP details, then you should choose from the drop-down list **Download without sensitive information**.
-  :::
 
 ### General settings
 
