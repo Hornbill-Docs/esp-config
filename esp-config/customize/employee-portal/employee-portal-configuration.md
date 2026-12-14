@@ -78,6 +78,18 @@ A new attribute called Home Organization has been added to the [User Account](/e
 
 Hornbill provides a Progressive Web App (PWA) to give users a fast, UI-rich way of accessing the Employee Portal. The mobile app can be accessed by opening a browser on the mobile device and navigating to `mcatalog.hornbill.com/<Your_Instance>/`.
 
+## Translations
+
+The translations allow you to change the displayed text and provide translations into multiple languages.
+
+### Language selection
+
+From the language pick-list select the language that you want to translate.  This list will only show [supported languages](/esp-config/localization/supported-languages).
+
+### Translated
+
+Click on the text within the Translated column.  You will be presented with a dialog box to change the translation.  If you are translating to a language that is different from your own language, a `Suggest` button can be used to provide a Google translation.
+
 ## Settings
 
 Additional [Core Settings](/esp-config/advanced-tools-and-settings/core-settings) can be configured to further change how the Employee Portal functions and looks.
