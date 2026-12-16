@@ -94,3 +94,76 @@ You can make your forms feel more personal by automatically pulling in the user'
 * **user.phone** - Displays the work phone number of the logged-in user.
 * **user.managerName** - Displays the name of the manager of the person raising the request.
 * **user.siteName** - Displays the name of the user's site as set on their profile.
+
+## Testing an Intelligent Capture
+
+Use the **Test** option in the Intelligent Capture Designer to check how a capture behaves before making it available to its intended respondents. You can test the forms, check the routing between nodes, and inspect the data available to the capture as it runs.
+
+### Starting a capture test
+
+1. In Configuration, open the Intelligent Capture that you want to test.
+2. In the Intelligent Capture Designer, select **Test**.
+3. In the **Test options** dialog, configure the following:
+   * **Choose language to test**. Select the language to use when running the capture. This is useful when checking translated labels, descriptions, and questions.
+   * **Choose runtime context**. Select **Analyst User** or **Portal User**, depending on the context in which you want to test the capture.
+4. Select **Run**.
+
+The test can be run against a draft capture. While the test is running, the designer displays the capture workflow alongside a panel containing three tabs: **UI Capture**, **Debug Data**, and **Session data**.
+
+### UI Capture
+
+The UI Capture tab provides an interactive view of the capture forms, allowing you to work through them as a respondent would. The test view identifies the user, language, and runtime context being used.
+
+Enter representative answers and progress through the forms to check that the appropriate questions are displayed, that field validation works as expected, and that the answers lead to the intended route through the capture.
+
+### Debug Data
+
+The Debug Data tab displays the capture payload in JSON format. It provides a view of the data available to the capture, including global capture values (under `pcfglobals`) and data associated with the forms and their fields.
+
+Use this information to:
+
+* Identify the names of forms and fields within the payload.
+* Check the values produced by answers or selections made in UI Capture.
+* Investigate missing or unexpected values.
+* Troubleshoot Decision nodes and expressions that rely on data collected during the capture.
+
+For example, when an answer does not take the expected path through a Decision node, inspect the value in Debug Data and compare it with the condition configured on the node.
+
+### Session data
+
+The Session data tab displays information about the user session being used to run the test. It includes:
+
+* Account URN, user ID, user name, first name, and last name.
+* Job title, phone, mobile, and e-mail.
+* Language and timezone offset.
+* Manager ID and manager name.
+* Site ID, site name, and home organization.
+
+Use this tab when testing capture forms that reference session variables, such as a user's first name, manager, or site. It can help identify why a session-dependent value is missing or differs from what you expected.
+
+### Restarting or stopping a test
+
+While a test is running, the designer provides two options:
+
+* **Restart**. Start the test again to try a different set of answers.
+* **Stop**. End the test and return to the designer.
+
+### What to check when testing
+
+| Area | What to check |
+| --- | --- |
+| Forms and questions | Wording, descriptions, and order of questions are appropriate for the intended respondent. |
+| Mandatory fields | Required information cannot be omitted. |
+| Default values | Configured default values are appropriate. |
+| Field validation | Valid values are accepted and invalid values are handled as intended. |
+| Conditional fields | Questions that depend on previous answers appear or are hidden as expected. |
+| Decision nodes | Different answers take the capture along the appropriate paths. |
+| Translations | Questions and descriptions appear in the selected language as intended. |
+| Session variables | Values associated with the user session are as expected. |
+| End and Cancel nodes | Each route reaches the intended conclusion. |
+
+:::tip
+Test with different sets of answers, particularly where a Decision node provides multiple routes through the capture. A single successful test does not demonstrate that every possible route will behave as intended.
+:::
+
+Testing complements [Intelligent Capture design validation](/esp-config/automation/intelligent-capture-validation). Design validation helps identify configuration issues, while testing is concerned with the experience of completing the capture and the behavior of its configured logic.
