@@ -3,7 +3,7 @@
   "title": "Platform Configuration Guide",
   "description": "Configuration and Administration Guide for the Hornbill ESP Platform",
   "publicSource": "https://github.com/Hornbill-Docs/esp-config",
-  "version": "1.18.1",
+  "version": "1.19.0",
   "productFamily": "esp",
   "tags": [
     "esp",
@@ -206,6 +206,10 @@
               {
                 "text": "Design",
                 "link": "esp-config/customize/employee-portal/employee-portal-design"
+              },
+              {
+                "text": "Theme and Color",
+                "link": "esp-config/customize/employee-portal/employee-portal-theme-and-color"
               },
               {
                 "text": "General Widgets",
