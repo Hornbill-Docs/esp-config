@@ -95,7 +95,7 @@ The following actions are available in the toolbar when a report is open:
   Hold **Ctrl** while selecting to choose multiple columns.
   :::
 
-* **Visible**: Select this checkbox to display the column in the PDF output. Deselect it if you only need the column for filtering or grouping. CSV, XLS, and XLSX formats always contain all columns
+* **Visible**: Select this checkbox to display the column in PDF and HTML output. Deselect it if you only need the column for filtering or grouping. CSV, XLS, and XLSX files always include every selected column, even if **Visible** is deselected.
 
 **Select Filter:** Define criteria to limit the data returned by the report. This ensures your report only shows relevant records.
 
@@ -216,4 +216,4 @@ Each field has a default size limit of 1,024 characters. You can increase this t
 
 ### Hidden columns
 
-Hidden columns do not appear in PDF files. However, CSV, XLS, and XLSX files include hidden columns. To exclude data from these formats, remove the column from the report configuration.
+Hidden columns do not appear in PDF or HTML files. However, CSV, XLS, and XLSX files include hidden columns. To exclude data from these formats, remove the column from the report configuration.
