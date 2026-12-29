@@ -3,7 +3,7 @@
   "title": "Platform Configuration Guide",
   "description": "Configuration and Administration Guide for the Hornbill ESP Platform",
   "publicSource": "https://github.com/Hornbill-Docs/esp-config",
-  "version": "1.19.1",
+  "version": "1.19.2",
   "productFamily": "esp",
   "tags": [
     "esp",
@@ -596,6 +596,58 @@
     {
       "title": "Webhook Expression",
       "link": "esp-config/_inline/webhook-expression"
+    },
+    {
+      "title": "Inbound Webhook Name",
+      "link": "esp-config/_inline/webhook-inbound-name"
+    },
+    {
+      "title": "Who Can Call an Inbound Webhook",
+      "link": "esp-config/_inline/webhook-inbound-authentication"
+    },
+    {
+      "title": "Inbound Webhook - Shared Secret Signature",
+      "link": "esp-config/_inline/webhook-inbound-auth-hmac"
+    },
+    {
+      "title": "Inbound Webhook - Public Key Signature",
+      "link": "esp-config/_inline/webhook-inbound-auth-public-key"
+    },
+    {
+      "title": "Inbound Webhook - Identity Provider Token (JWT)",
+      "link": "esp-config/_inline/webhook-inbound-auth-jwt"
+    },
+    {
+      "title": "Inbound Webhook - Secret Token",
+      "link": "esp-config/_inline/webhook-inbound-auth-token"
+    },
+    {
+      "title": "Inbound Webhook - User Name and Password",
+      "link": "esp-config/_inline/webhook-inbound-auth-basic"
+    },
+    {
+      "title": "Inbound Webhook Security Context",
+      "link": "esp-config/_inline/webhook-inbound-security-context"
+    },
+    {
+      "title": "Inbound Webhook Setup Handshake",
+      "link": "esp-config/_inline/webhook-inbound-setup-handshake"
+    },
+    {
+      "title": "Inbound Webhook HTTP Method",
+      "link": "esp-config/_inline/webhook-inbound-http-method"
+    },
+    {
+      "title": "Inbound Webhook Mode",
+      "link": "esp-config/_inline/webhook-inbound-mode"
+    },
+    {
+      "title": "Inbound Webhook Expression",
+      "link": "esp-config/_inline/webhook-inbound-expression"
+    },
+    {
+      "title": "HookScript",
+      "link": "esp-config/_inline/webhook-inbound-hookscript"
     },
     {
       "title": "Workflow Authorization Lifespan Settings",

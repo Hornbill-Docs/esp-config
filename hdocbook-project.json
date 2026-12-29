@@ -11,25 +11,28 @@
       "https://www.iso.org/obp/ui/",
       "https://pipedream.com/requestbin",
       "https://github.com/hornbill/SCOrchHornbillIntegration/blob/master/Hornbill_Integration_Runbooks.ois_export"
+    ],
+    "spellcheckDictionary": [
+      "Hornbill"
     ]
   },
   "redirects": [
-    { 
+    {
       "url": "/esp-config/advanced-tools-and-settings/database-direct",
       "location": "/esp-config/advanced-tools-and-settings/low-level-database-query-tool",
-      "code": 308 
+      "code": 308
     },
-    { 
+    {
       "url": "/esp-config/email/adding-an-email-domain",
       "location": "/esp-config/email/email-domains",
-      "code": 308 
+      "code": 308
     },
-    { 
+    {
       "url": "/esp-config/customize/customer-portal-setup",
       "location": "/esp-config/customize/customer-portal/configure-customer-portal",
-      "code": 308 
+      "code": 308
     },
-    { 
+    {
       "url": "/esp-config/email/routing-rules",
       "location": "/esp-config/email/using-email-routing-rules",
       "code": 308
@@ -37,7 +40,7 @@
     {
       "url": "/esp-config/internationalization/user-interface-translations",
       "location": "/esp-config/localization/user-interface-translations",
-      "code":301
+      "code": 301
     },
     {
       "url": "/esp-config/internationalization/supported-languages",
@@ -49,11 +52,11 @@
       "location": "/esp-config/localization/translation-mode",
       "code": 301
     },
-    { 
-     "url": "/esp-config/data/profiles",
-     "location": "/servicemanager-config/administration/profiles",
-     "code": 308, 
-     "skip_location_validation": true
+    {
+      "url": "/esp-config/data/profiles",
+      "location": "/servicemanager-config/administration/profiles",
+      "code": 308,
+      "skip_location_validation": true
     },
     {
       "url": "/esp-config/organizational-data/guest-accounts",
