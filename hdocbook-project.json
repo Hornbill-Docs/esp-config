@@ -18,6 +18,16 @@
   },
   "redirects": [
     {
+      "url": "/esp-config/integration/webhooks",
+      "location": "/esp-config/integration/webhooks/outbound-webhooks",
+      "code": 308
+    },
+    {
+      "url": "/esp-config/_inline/webhook-inbound-hookscript",
+      "location": "/esp-config/_inline/webhook-inbound-gluescript",
+      "code": 308
+    },
+    {
       "url": "/esp-config/advanced-tools-and-settings/database-direct",
       "location": "/esp-config/advanced-tools-and-settings/low-level-database-query-tool",
       "code": 308

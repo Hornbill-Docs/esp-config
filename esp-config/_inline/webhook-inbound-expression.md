@@ -2,7 +2,7 @@
 
 An optional check of each call, before the script runs. If the expression isn't true for a call, the call is refused with 403 and the script doesn't run. Use it to accept only calls you expect, such as calls from the sender's addresses.
 
-The expression is checked after the caller has been checked by [who can call the webhook](/esp-config/_inline/webhook-inbound-authentication).
+The expression is checked after the caller has been checked by [who can call the webhook](https://docs.hornbill.com/esp-config/_inline/webhook-inbound-authentication).
 
 The editor lists the identifiers and functions as you type.
 

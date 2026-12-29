@@ -23,4 +23,4 @@ Of the APIs a script can call, only `utility::hmac256` works with the default An
 
 ## The APIs a script can call
 
-Whatever its security context, a script can only call the APIs allowed for inbound webhooks on your instance. See [HookScript](/esp-config/_inline/webhook-inbound-hookscript).
+Whatever its security context, a script can only call the APIs allowed for inbound webhooks on your instance. See [GlueScript](https://docs.hornbill.com/esp-config/_inline/webhook-inbound-gluescript).

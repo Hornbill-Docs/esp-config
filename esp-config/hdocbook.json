@@ -278,8 +278,22 @@
             "link": "esp-config/integration/hornbill-ai"
           },
           {
-            "text": "Webhooks",
-            "link": "esp-config/integration/webhooks"
+            "text": "Outbound Webhooks",
+            "link": "esp-config/integration/webhooks/outbound-webhooks"
+          },
+          {
+            "text": "Inbound Webhooks",
+            "expand": false,
+            "items": [
+              {
+                "text": "About Inbound Webhooks",
+                "link": "esp-config/integration/webhooks/inbound-webhooks"
+              },
+              {
+                "text": "GlueScript Reference",
+                "link": "esp-config/integration/webhooks/gluescript"
+              }
+            ]
           },
           {
             "text": "Integration Connectors",
@@ -646,8 +660,8 @@
       "link": "esp-config/_inline/webhook-inbound-expression"
     },
     {
-      "title": "HookScript",
-      "link": "esp-config/_inline/webhook-inbound-hookscript"
+      "title": "GlueScript",
+      "link": "esp-config/_inline/webhook-inbound-gluescript"
     },
     {
       "title": "Workflow Authorization Lifespan Settings",

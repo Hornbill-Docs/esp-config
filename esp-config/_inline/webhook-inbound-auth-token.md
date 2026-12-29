@@ -2,7 +2,7 @@
 
 The caller sends a secret token with every call, in a header or in a field of the JSON body. The call is refused if the token isn't the one held in KeySafe.
 
-The token is sent with every call, so anyone who sees a call can use the token. If the sender supports signatures, a [shared secret signature](/esp-config/_inline/webhook-inbound-auth-hmac) is safer.
+The token is sent with every call, so anyone who sees a call can use the token. If the sender supports signatures, a [shared secret signature](https://docs.hornbill.com/esp-config/_inline/webhook-inbound-auth-hmac) is safer.
 
 ## Settings
 

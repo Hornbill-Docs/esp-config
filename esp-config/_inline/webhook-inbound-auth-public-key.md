@@ -16,4 +16,4 @@ Select **Standard Webhooks** under **Fill in for** to use Ed25519 signatures in 
 |**Timestamp header**|Only when the signed content includes `{timestamp}`. The time of the call, as Unix seconds. A call signed more than 5 minutes ago is refused, so a captured call can't be sent again later.|
 |**ID header**|Only when the signed content includes `{id}`. The header with the call's unique ID.|
 
-Under **More signature settings** you can set what is signed, the signature prefix and header part, and a prefix the value in KeySafe starts with. They work as they do for a [shared secret signature](/esp-config/_inline/webhook-inbound-auth-hmac).
+Under **More signature settings** you can set what is signed, the signature prefix and header part, and a prefix the value in KeySafe starts with. They work as they do for a [shared secret signature](https://docs.hornbill.com/esp-config/_inline/webhook-inbound-auth-hmac).
