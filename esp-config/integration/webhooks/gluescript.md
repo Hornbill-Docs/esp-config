@@ -26,7 +26,7 @@ These are all the names a GlueScript can use, besides the standard JavaScript bu
 |[`log`](#log)|Writes to the call's processing log|
 |[`console`](#console)|Also writes to the processing log|
 |[`esp`](#esp)|Calls Hornbill APIs|
-|[`http_request()`](#http-request)|Calls another system over HTTP|
+|[`http_request()`](#http_request)|Calls another system over HTTP|
 |[`http_request_async()`](#calling-several-things-at-once)|The same, returning a promise|
 |[`setTimeout()`, `setInterval()`, `clearTimeout()`, `clearInterval()`](#timers)|Timers|
 |[`btoa()`, `atob()`, `atob2()`, `md5()`](#encoding-helpers)|Base64 and MD5|
