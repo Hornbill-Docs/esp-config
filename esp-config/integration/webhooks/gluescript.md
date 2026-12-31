@@ -3,7 +3,48 @@ layout: article-toc
 ---
 # GlueScript Reference
 
-GlueScript is the JavaScript that an [inbound webhook](/esp-config/integration/webhooks/inbound-webhooks) runs for each call it accepts. This article is a complete reference to what a GlueScript can use.
+GlueScript is Hornbill's runtime environment for code that you write yourself. You write a short script in standard JavaScript, and Hornbill runs it for you, safely and securely, with nothing to install or host.
+
+A GlueScript runs each time an [inbound webhook](/esp-config/integration/webhooks/inbound-webhooks) accepts a call from another system. This article explains what GlueScript is for, how it keeps your instance safe, and everything a script can use.
+
+## Why it's called GlueScript
+
+GlueScript is the glue between systems. When something happens in another system, that system can tell Hornbill about it by calling a webhook. But it sends its own data, in its own format, and knows nothing about Hornbill's APIs. Something has to sit between the two, read what arrived, decide what it means, and make the right API calls. That is the job of a GlueScript.
+
+A typical script does some or all of these things:
+
+- Reads the call, and picks out the values that matter
+- Decides what to do, or that there is nothing to do
+- Asks another system for more information
+- Calls a Hornbill API, for example to create a task, post to an activity stream or start a runbook
+- Answers the caller
+
+For example, this complete script starts a runbook when a monitoring system reports a critical alert:
+
+```javascript
+const alert = request.json();
+
+if (alert.severity === "critical")
+    esp.apicall("automation", "runbookRun", { name: "critical-alert" });
+else
+    log.info("Nothing to do for severity", alert.severity);
+```
+
+Glue works best in small amounts. Keep a script to connecting things, and leave longer processes to the runbooks and other Hornbill features it starts.
+
+## Designed for code you write
+
+GlueScript was designed specifically to run code written by customers. A script can do what it needs to connect systems, and is kept away from everything else:
+
+- **Every call is isolated.** Each run has its own process and a new JavaScript environment, which end with the script. One run can't see the data of another, and a script that fails doesn't affect other calls.
+- **Callers are checked first.** You choose how a caller proves it is allowed to call, and a call that fails the checks is refused before your script runs.
+- **Rights are limited.** A script has only the rights of the security context you choose for it, on your own instance. It never has the rights of whoever made the call.
+- **Only approved APIs can be called.** A script can call only the [Hornbill APIs](#esp) made available to GlueScript, whatever rights its security context has.
+- **There is nothing else to reach.** A script has no access to files, other processes, environment variables or the database. It can call other systems over HTTP, but only at public addresses, and the certificates of `https://` servers are checked.
+- **Resources are limited.** Each run has [limits](#limits) on its time, memory and work, so a mistake such as an endless loop is stopped.
+- **Every accepted call is recorded.** The request, the response, what the script logged and what it used are all in the Incoming Request Log.
+
+Some things are still up to you. Give a script a security context with only the rights it needs, check the values it receives before you use them, and don't write passwords or tokens to the log.
 
 ## The environment
 
@@ -45,7 +86,7 @@ The incoming call. It is read only.
 |`request.path`|string|The URL path, without the query string.|
 |`request.queryString`|string|The query string as it was sent, without the `?`. Empty if there isn't one.|
 |`request.query`|object|The query string, decoded, as an object. A name that is repeated has an array of values.|
-|`request.headers`|object|All the headers, with lower-case names. A header that is sent more than once has its values joined with `", "`.|
+|`request.headers`|object|All the headers, with lower-case names. If a header is sent more than once, only the last value is kept.|
 |`request.header(name)`|function|One header, with its name in any case, or `undefined` if it wasn't sent.|
 |`request.body`|string|The body as text.|
 |`request.json()`|function|The body parsed as JSON. It throws an error if the body isn't valid JSON.|
